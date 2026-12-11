@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Speed Boost</h1>
+    <button id="themeToggle" class="theme-toggle">
+      <i class="fa-solid fa-eye"></i>
+    </button>
+  </div>
+
+  <!-- Tutorial Section -->
+  <div id="tutorial" class="tutorial">
+    <div class="tutorial-content">
+      <h3>Welcome! 👋</h3>
+      <p><strong>Hold Mode:</strong> Press and hold your key to temporarily boost speed</p>
+      <p><strong>Toggle Mode:</strong> Press once to enable, press again to disable</p>
+      <button id="closeTutorial">Got it!</button>
+    </div>
+  </div>
+
+  <label>Speed Presets</label>
+  <div class="preset-buttons">
+    <button class="preset" data-speed="1.5">1.5x</button>
+    <button class="preset" data-speed="2">2x</button>
+    <button class="preset" data-speed="2.5">2.5x</button>
+    <button class="preset" data-speed="3">3x</button>
+    <button class="preset" data-speed="4">4x</button>
+  </div>
+
+  <div class="input-row">
+    <div class="input-group">
+      <label>Hold Key</label>
+      <input type="text" id="holdKey" placeholder="Shift">
+    </div>
+    <div class="input-group">
+      <label>Toggle Key</label>
+      <input type="text" id="toggleKey" placeholder="Control">
+    </div>
+  </div>
+
+  <div class="input-row">
+    <div class="input-group">
+      <label>Skip Forward (3 min)</label>
+      <input type="text" id="forwardKey" placeholder="a">
+    </div>
+    <div class="input-group">
+      <label>Skip Backward (3 min)</label>
+      <input type="text" id="backwardKey" placeholder="b">
+    </div>
+  </div>
+
+  <div class="button-group">
+    <button id="save">Save</button>
+    <button id="reset" class="reset-btn">Reset</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
